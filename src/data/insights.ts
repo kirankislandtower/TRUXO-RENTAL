@@ -1,5 +1,94 @@
 export const insightsData = [
   {
+    id: 5,
+    slug: "wheel-excavator-vs-crawler-excavator",
+    title: "Wheel Excavator vs Crawler Excavator: Which to Hire?",
+    excerpt: "Wheel excavator vs crawler excavator: compare stability, ground, transport and cost on UAE sites, with a 6-step decision guide and rental checklist.",
+    content: `
+In the wheel excavator vs crawler excavator decision, pick a crawler (tracked) excavator for heavy digging, soft or sandy ground, slopes and long stays in one place. Pick a wheel excavator when the machine has to move often between work fronts on paved or hard ground, such as road, utility and urban jobs, and when protecting finished surfaces matters.
+This guide compares the wheel excavator vs crawler excavator on the points that matter on UAE sites, then gives a decision guide and a checklist to make the call before you request a quote.
+
+### What is the difference between a wheel and a crawler excavator?
+The difference is the undercarriage. A crawler excavator sits on steel or rubber tracks, while a wheel excavator sits on rubber tyres and usually has outriggers, a dozer blade or both to steady it while digging.
+That one change affects how the machine travels, how it spreads its weight, how stable it is at full reach, how it is moved between sites and how much it disturbs the surface underneath. The boom, arm and bucket work in much the same way on both.
+
+### Wheel excavator vs crawler excavator: side-by-side comparison
+Use this as a quick reference, and check the spec sheet of the exact machine offered.
+- Ground conditions: crawlers handle loose sand, soft fill, mud and uneven ground far better; wheel machines are at their best on asphalt, concrete, compacted roads and firm hardstanding.
+- Stability while digging: tracks give a wide, stable footprint all the time; a wheel excavator reaches its rated stability only when outriggers or the blade are down on firm ground.
+- Digging and lifting: crawlers are generally the stronger choice for deep, heavy or continuous digging and for lifting at long reach; wheel machines are well suited to trenching, loading and general utility work.
+- Moving around the site: wheel excavators reposition quickly over hard ground; crawlers are slow travellers and are best left working one area.
+- Moving between sites: a wheel excavator can often drive short distances where it is registered and permitted for road use; a crawler normally needs a low-bed trailer for every move.
+- Surface damage: rubber tyres are kinder to asphalt, kerbs and paving; steel tracks can mark or damage finished surfaces unless protected with mats or boards.
+- Running and wear costs: tracks and undercarriage parts are a significant wear item on crawlers; on wheel machines the tyres are the main wear item to watch.
+
+### When should you choose a crawler excavator?
+Choose a crawler when the job is about digging power and stability rather than speed of movement. Tracks spread the weight over a large area, which keeps the machine stable on loose ground and at the edge of excavations.
+Typical crawler jobs on UAE sites include:
+- Bulk excavation for basements and foundations
+- Site preparation and cut-and-fill on open desert or reclaimed land
+- Deep trenching where the machine works close to the trench edge
+- Demolition, rock breaking and heavy hydraulic breaker work
+- Work on slopes, embankments and stockpiles
+- Long periods in one area, where daily travel is minimal
+Many UAE sites have loose sand or recently placed fill, where tyres can sink or spin and outriggers can settle, so a crawler is usually the safer starting point.
+
+### When is a wheel excavator the better choice?
+A wheel excavator earns its place when the machine spends a lot of time moving between work fronts on hard ground. Road works, utility and drainage repairs, kerb and paving jobs, landscaping on finished plots and maintenance work inside industrial yards are good examples.
+Because it repositions without a trailer, one wheel excavator can serve several short tasks in a day. It is also the better fit where tracks are not allowed on finished surfaces, such as live roads and newly paved areas.
+### Is a wheel excavator as stable as a crawler?
+A wheel excavator with outriggers or a blade set down on firm, level ground is designed to be stable for digging and lifting within its rated lift chart. Without them, or on soft ground, it is less stable than a comparable crawler.
+The operator must deploy the stabilisers before heavy digging or lifting, and the ground under each pad must be able to take the load. On sand or fresh backfill, pads can sink, so plan for timber mats or steel plates, or choose a crawler instead. Always confirm the lift chart for the exact configuration you will use, including whether it is rated over the side or over the front or rear.
+
+### How does the choice affect rental cost and mobilisation?
+The machine rate is only part of the cost. Mobilisation, the number of moves and idle time all change the total.
+A crawler normally needs a low-bed trailer to arrive, leave and move between separate sites, and each trip costs time and money. A wheel excavator may avoid some of those trips, but only where it is legally allowed to travel on the roads in question and with a licensed driver. Ask the rental company how each machine will be moved and get the transport cost in writing for every move you expect, not just the first delivery.
+On one site with one long excavation, crawler transport is a one-off. On a job with many work fronts spread across a district, it adds up quickly.
+
+### Wheel or crawler excavator? A 6-step decision guide
+If most answers point one way, you have your machine.
+- Step 1: Check the ground. Loose sand, soft fill, mud or slopes point to a crawler. Paved, compacted or hard surfaces allow a wheel excavator.
+- Step 2: Count the moves. If the machine must move between several work fronts or sites each day or week, a wheel excavator saves time. If it stays in one area, a crawler loses nothing.
+- Step 3: Define the heaviest task. Deep bulk digging, breaker work and heavy lifts at long reach favour a crawler.
+- Step 4: Check the surface rules. If tracks would damage finished paving or are not permitted, choose wheels or plan protection mats.
+- Step 5: Check road travel. If you plan to drive a wheel excavator between locations, confirm with the rental company and the relevant authority that the machine and driver are permitted to do so.
+- Step 6: Compare the total cost. Ask for the machine rate plus every mobilisation and demobilisation, then compare both options on the same basis.
+
+### Checklist: questions to ask the rental company
+Ask these before you confirm either machine:
+- What is the exact model, operating weight, maximum dig depth and reach?
+- For a wheel excavator, does it have outriggers, a blade or both, and can I see the lift chart with stabilisers down?
+- Is the wheel excavator registered for road use, and what does the rental company allow regarding road travel?
+- How will the machine be delivered and moved, and what does each move cost?
+- What buckets and attachments are included, and what is the quick coupler type?
+- Is the rate with or without an operator, and what working hours per day does it cover?
+- Who is responsible for tyre damage, track wear, fuel and daily checks?
+- What is the breakdown response, and will a replacement machine be supplied if needed?
+
+
+### Frequently asked questions
+
+### Which is cheaper to rent, a wheel or crawler excavator?
+It depends on the model, size, duration and supplier, so compare quotes rather than assuming. Always include mobilisation and every expected move in the comparison, because transport can change which option is cheaper overall.
+
+### Can a wheel excavator work on sand?
+It can on firm or compacted sand, but loose sand reduces traction and can let tyres and outrigger pads sink. For loose sand and fresh fill, a crawler excavator is usually the safer and more productive choice.
+
+### Can a wheel excavator drive on public roads in the UAE?
+Some wheel excavators are registered for road use, but this depends on the machine, its registration and local traffic rules, and the driver needs the appropriate licence. Confirm with the rental company and the relevant authority before planning any road travel.
+
+### Is a chain excavator the same as a crawler excavator?
+Yes. Chain excavator, crawler excavator and tracked excavator are names for the same type of machine, one that moves on tracks rather than wheels.
+
+TRUXO Heavy Equipment Rental is based in Dubai and has both types in its fleet: DEVELON DX190WA wheel excavators and a Hyundai HX220HD crawler (chain) excavator, supported by 24/7 technical support and deployment across the UAE. If you are unsure whether wheels or tracks suit your site, send your job details and the answers to the checklist above through truxo.ae/contact and our team will recommend a machine and send a quote.
+    `,
+    date: "Dec 10, 2026",
+    author: "TRUXO Editorial Team",
+    category: "Equipment Guides",
+    image: "/images/qk70fve6.jpg",
+    featured: true
+  },
+  {
     id: 4,
     slug: "excavator-rental-dubai-size-guide",
     title: "Excavator Rental in Dubai: How to Choose the Right Size",
@@ -94,7 +183,7 @@ TRUXO Heavy Equipment Rental is based in Dubai and supplies excavators for excav
     author: "TRUXO Editorial Team",
     category: "Rental Guides",
     image: "/images/qk70fve6.jpg",
-    featured: true
+    featured: false
   },
   {
     id: 1,
