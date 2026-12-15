@@ -196,7 +196,7 @@ export default function Home() {
     },
     {
       title: "Wheel Loaders",
-      img: "/images/Revealing The Profitability Of Used Wheel Excavators.jpeg",
+      img: "/images/wheel_shovel.jpg",
       desc: "Our wheel loaders (also known as wheel shovels or front-end loaders) are built for efficient loading, transporting, and stockpiling of materials such as sand, gravel, soil, and aggregates.",
     },
     {
