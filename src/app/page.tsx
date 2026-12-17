@@ -39,7 +39,7 @@ function PresentationChip({ onOpen, delay, className = "" }: { onOpen: () => voi
       whileTap={{ scale: 0.97 }}
       className={`group h-28 w-48 overflow-hidden rounded-2xl border border-white/25 shadow-2xl ${className}`}
     >
-      <Image src="/images/hero_loader.jpg" alt="" fill sizes="192px" className="object-cover brightness-75 transition duration-500 group-hover:scale-105 group-hover:brightness-100" />
+      <Image src="/images/hero_loader.jpg" alt="TRUXO wheel loader, company presentation video" fill sizes="192px" className="object-cover brightness-75 transition duration-500 group-hover:scale-105 group-hover:brightness-100" />
       <span className="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent" />
       <span className="absolute inset-0 flex items-center justify-center">
         <span className="flex h-12 w-12 items-center justify-center rounded-full bg-[#C5A059] text-[#111113] shadow-lg">

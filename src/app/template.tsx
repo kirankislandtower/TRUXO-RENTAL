@@ -34,7 +34,7 @@ export default function Template({ children }: { children: React.ReactNode }) {
           <div className="relative flex items-center justify-center">
             <div className="absolute inset-0 rounded-full border-4 border-white/5" />
             <div className="w-28 h-28 md:w-40 md:h-40 rounded-full border-4 border-transparent border-t-[#C5A059] border-r-[#C5A059] animate-spin" />
-            <Image src="/logo.jpeg" width={96} height={96} alt="" priority className="absolute w-16 h-16 md:w-24 md:h-24 object-contain rounded-full border border-white/10" />
+            <Image src="/logo.jpeg" width={96} height={96} alt="TRUXO Heavy Equipment Rental logo" priority className="absolute w-16 h-16 md:w-24 md:h-24 object-contain rounded-full border border-white/10" />
           </div>
         </div>
       )}

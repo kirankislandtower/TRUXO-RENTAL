@@ -100,11 +100,15 @@ It is best avoided in enclosed areas because exhaust fumes build up. If there is
 ### Is it better to rent or buy a forklift?
 Renting usually suits seasonal peaks, short projects and cover for a truck under repair. Buying can make sense for steady daily use over several years, if you can also manage maintenance, inspection and operator training.
 
-TRUXO Heavy Equipment Rental is based in Dubai and rents forklifts for container loading and unloading, warehouse racking and stacking, factory handling and construction sites, with 24/7 technical support and deployment across the UAE. Send your measurements and the checklist above through truxo.ae/contact to get a quote.
+TRUXO Heavy Equipment Rental is based in Dubai and offers [forklift rental in Dubai](/services/forklift-rental-dubai) for container loading and unloading, warehouse racking and stacking, factory handling and construction sites, with 24/7 technical support and deployment across the UAE. Send your measurements and the checklist above through [our contact page](/contact) to get a quote.
     `,
     date: "Dec 17, 2026",
     author: "TRUXO Editorial Team",
     category: "Rental Guides",
+    services: [
+      { label: "Forklift rental Dubai", href: "/services/forklift-rental-dubai" },
+      { label: "Truck rental Dubai", href: "/services/truck-rental-dubai" },
+    ],
     image: "/images/seqi1xl1.jpg",
     featured: true
   },
@@ -189,11 +193,16 @@ Some wheel excavators are registered for road use, but this depends on the machi
 ### Is a chain excavator the same as a crawler excavator?
 Yes. Chain excavator, crawler excavator and tracked excavator are names for the same type of machine, one that moves on tracks rather than wheels.
 
-TRUXO Heavy Equipment Rental is based in Dubai and has both types in its fleet: DEVELON DX190WA wheel excavators and a Hyundai HX220HD crawler (chain) excavator, supported by 24/7 technical support and deployment across the UAE. If you are unsure whether wheels or tracks suit your site, send your job details and the answers to the checklist above through truxo.ae/contact and our team will recommend a machine and send a quote.
+TRUXO Heavy Equipment Rental is based in Dubai and has both types in its fleet: DEVELON DX190WA wheel excavators and a Hyundai HX220HD crawler (chain) excavator, supported by 24/7 technical support and deployment across the UAE. If you are unsure whether wheels or tracks suit your site, see our [excavator rental in Dubai](/services/excavator-rental-dubai) page, or send your job details and the answers to the checklist above through [our contact page](/contact) and our team will recommend a machine and send a quote.
     `,
     date: "Dec 10, 2026",
     author: "TRUXO Editorial Team",
     category: "Equipment Guides",
+    services: [
+      { label: "Excavator rental Dubai", href: "/services/excavator-rental-dubai" },
+      { label: "Wheel loader rental Dubai", href: "/services/wheel-loader-rental-dubai" },
+      { label: "Truck rental Dubai", href: "/services/truck-rental-dubai" },
+    ],
     image: "/images/qk70fve6.jpg",
     featured: false
   },
@@ -286,11 +295,16 @@ Rental terms typically range from a single day to several months. For longer job
 ### Do I need a permit to dig in Dubai?
 Excavation work generally needs approvals and no-objection certificates from the relevant authorities and utility owners before digging starts. Requirements depend on the location and type of work, so confirm them with your consultant or the relevant authority.
 
-TRUXO Heavy Equipment Rental is based in Dubai and supplies excavators for excavation, trenching, foundation work, demolition, site preparation and material handling, including DEVELON DX190WA wheel excavators and the Hyundai HX220HD crawler excavator, with 24/7 technical support and deployment across the UAE. To find the right machine for your job, send your site details using the checklist above through truxo.ae/contact and our team will come back with a quote.
+TRUXO Heavy Equipment Rental is based in Dubai and supplies excavators for excavation, trenching, foundation work, demolition, site preparation and material handling, including DEVELON DX190WA wheel excavators and the Hyundai HX220HD crawler excavator, with 24/7 technical support and deployment across the UAE. To find the right machine for your job, see our [excavator rental in Dubai](/services/excavator-rental-dubai) page or send your site details using the checklist above through [our contact page](/contact) and our team will come back with a quote.
     `,
     date: "Dec 03, 2026",
     author: "TRUXO Editorial Team",
     category: "Rental Guides",
+    services: [
+      { label: "Excavator rental Dubai", href: "/services/excavator-rental-dubai" },
+      { label: "Wheel loader rental Dubai", href: "/services/wheel-loader-rental-dubai" },
+      { label: "Truck rental Dubai", href: "/services/truck-rental-dubai" },
+    ],
     image: "/images/qk70fve6.jpg",
     featured: false
   },

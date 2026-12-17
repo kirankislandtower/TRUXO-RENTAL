@@ -33,7 +33,7 @@ export default function FleetBand({ items }: { items: FleetBandItem[] }) {
             exit={{ opacity: 0 }}
             transition={{ duration: 0.7, ease: "easeInOut" }}
           >
-            <Image src={items[active].img} alt="" fill sizes="100vw" className="object-cover" />
+            <Image src={items[active].img} alt={`${items[active].title} available for rent from TRUXO in Dubai`} fill sizes="100vw" className="object-cover" />
           </motion.div>
         </AnimatePresence>
         <div className="absolute inset-0 bg-black/40" />

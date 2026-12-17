@@ -15,6 +15,15 @@ export function generateStaticParams() {
   return insightsData.map((post) => ({ slug: post.slug }));
 }
 
+// Turns [label](/path) in article text into internal links. Only site paths are linked.
+function withLinks(text: string) {
+  const parts = text.split(/(\[[^\]]+\]\(\/[^)\s]*\))/g);
+  return parts.map((part, i) => {
+    const m = part.match(/^\[([^\]]+)\]\((\/[^)\s]*)\)$/);
+    return m ? <Link key={i} href={m[2]}>{m[1]}</Link> : part;
+  });
+}
+
 function isoDate(value: string): string | undefined {
   const date = new Date(value);
   return Number.isNaN(date.getTime()) ? undefined : date.toISOString();
@@ -115,12 +124,30 @@ export default async function InsightPostPage({ params }: Props) {
               return <h3 key={index} className="text-2xl mt-12 mb-6 text-[#C5A059]">{paragraph.replace('### ', '')}</h3>;
             }
             if (paragraph.startsWith('- ')) {
-              return <li key={index} className="ml-6 list-disc text-gray-300">{paragraph.replace('- ', '')}</li>;
+              return <li key={index} className="ml-6 list-disc text-gray-300">{withLinks(paragraph.replace('- ', ''))}</li>;
             }
             if (paragraph.trim() === '') return null;
-            return <p key={index} className="text-gray-300 leading-relaxed mb-6">{paragraph}</p>;
+            return <p key={index} className="text-gray-300 leading-relaxed mb-6">{withLinks(paragraph)}</p>;
           })}
         </div>
+
+        {post.services && post.services.length > 0 && (
+          <nav aria-label="Related rental services" className="mt-16 rounded-[2rem] border border-white/10 bg-white/[0.03] p-8">
+            <h2 className="font-orbitron text-lg font-black uppercase tracking-widest text-[#C5A059] mb-6">Related rental services</h2>
+            <ul className="flex flex-wrap gap-3">
+              {post.services.map((s) => (
+                <li key={s.href}>
+                  <Link
+                    href={s.href}
+                    className="inline-flex items-center gap-2 rounded-full border border-[#C5A059]/30 px-5 py-2.5 text-sm font-bold text-white transition-colors hover:border-[#C5A059] hover:text-[#C5A059]"
+                  >
+                    {s.label} <span aria-hidden="true">→</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        )}
 
       </article>
     </main>
