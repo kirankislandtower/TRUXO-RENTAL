@@ -1,5 +1,114 @@
 export const insightsData = [
   {
+    id: 6,
+    slug: "forklift-rental-dubai-warehouse-checklist",
+    title: "Forklift Rental Dubai: Warehouse Hire Checklist",
+    excerpt: "Forklift rental Dubai guide for warehouses: check load, lift height, aisles, power and licences, plus the 2027 safety rules, before you sign the contract.",
+    content: `
+Before you book a forklift rental in Dubai for a warehouse, check six things: the real weight and size of your loads, the lift height, the aisle and door clearances, the power type, the operator's licence and training, and what the rental agreement covers. Get the first three wrong and the truck may arrive on site and still be unable to do the work.
+This guide shows how to check each one, includes a checklist to send with your quote request, and covers the Dubai Municipality forklift safety measures due by 1 January 2027.
+
+### What size forklift do I need for a warehouse?
+Choose the size from your heaviest regular load, its depth on the forks and the height you need to place it, not from the headline tonnage. A forklift sold as a 3-ton truck does not lift 3 tons in every situation.
+The rated capacity on the data plate applies at a stated load centre, which is the distance from the face of the forks to the load's centre of gravity. As the load gets deeper, that distance grows and the safe capacity falls. Higher lifts and attachments usually reduce it further.
+For example, an evenly loaded pallet that is 1,200 mm deep on the forks has its centre of gravity about 600 mm out. If the truck's plate is rated at a 500 mm load centre, you cannot assume the full rating applies. Ask the rental company for the capacity at your load depth and your top lift height, with any attachment fitted.
+
+### How to measure your warehouse before hiring a forklift
+Take these measurements before asking for prices. One person with a tape measure can do most of it, and it prevents the wrong truck being delivered.
+- Step 1: Weigh or confirm the heaviest pallet, including packaging, and note its length, width and height.
+- Step 2: Measure the top racking beam from the floor. The forks must rise above it with enough clearance to place and withdraw the pallet.
+- Step 3: Measure the lowest point on the route, such as a dock door, sprinkler pipe, light fitting or mezzanine edge. Compare it with the mast height when lowered and when raised.
+- Step 4: Measure the narrowest clear aisle between stored pallets, not between the rack uprights. Compare it with the aisle width the truck needs to turn with your load.
+- Step 5: If you unload containers, check the door opening and ask for a mast with enough free lift, so the forks can rise without the mast extending into the container roof.
+- Step 6: Check ramps, dock levellers and upper floors. They must carry the truck and the load together, so ask the building owner for the permitted floor loading.
+
+### Electric vs diesel forklift: which is better for a warehouse?
+Electric is normally the better choice for enclosed warehouses, while diesel suits outdoor yards and rougher ground. The deciding factors are ventilation, floor condition, shift length and charging.
+- Electric: no exhaust at the point of use and less noise, which matters around food, packaging and staff. You need a suitable power supply, a ventilated charging area and enough charging time between shifts.
+- Diesel: quick refuelling and strong outdoor performance. Exhaust fumes make it a poor fit for enclosed spaces.
+- LPG: a middle option for mixed indoor and outdoor work, but it still produces exhaust and needs ventilation and safe cylinder storage.
+Check the tyres too. Solid or cushion tyres suit smooth floors, pneumatic tyres cope better with yards, and non-marking tyres protect clean floors.
+If your aisles are too narrow for a standard counterbalance forklift, a reach truck or other narrow-aisle machine may be the right answer. Ask about this before you consider moving the racking.
+
+### What are the forklift safety requirements in Dubai?
+Operators need the correct licence and training, and the forklift needs to be inspected and kept in safe condition. The exact documents depend on your location, landlord, free zone and client, so ask your HSE team which certificates they accept.
+In a 2026 circular on safe forklift operation, Dubai Municipality told owners and operators of industrial establishments and warehouses to fully implement a set of measures no later than 1 January 2027. They include:
+- A traffic management plan that separates forklift routes from pedestrian paths and sets speed limits
+- 360-degree cameras on forklifts
+- Proximity sensors that alert the operator to nearby objects
+- Daily checks before use, planned maintenance and a written inspection log
+- Accredited training for all forklift operators from authorised institutions
+- Seat belt use, no passengers, and no lifting of people on forks or pallets
+The circular also recommends blue and red warning spotlights. It does not say how rented forklifts are treated, so settle in writing who supplies and maintains the camera and sensors before delivery. Read the current circular or ask Dubai Municipality how it applies to you. Sites in Sharjah, Abu Dhabi and the free zones should check with their own authority.
+
+### What affects forklift rental cost in Dubai?
+The main cost drivers are capacity, lift height, power type, rental length and whether an operator is included. Delivery distance, attachments and the number of shifts also change the price.
+A low day rate can still be the expensive offer. To compare quotes for forklift rental in Dubai fairly, ask each supplier to state:
+- Daily, weekly or monthly rate, and the hours included
+- Charge for extra hours, night shifts and weekends
+- Delivery and collection charges
+- Operator cost and overtime, if you need one
+- Who pays for fuel, charging, tyres and routine servicing
+- Response time for a breakdown and whether a replacement is provided
+- Insurance cover and your liability for damage
+
+### Forklift rental Dubai checklist: what to send for a quote
+Copy this list into your enquiry. It lets the rental company confirm the right truck the first time.
+- Site location, delivery access and any gate pass rules
+- Heaviest load, with pallet dimensions and depth on the forks
+- Top lift height and lowest overhead clearance
+- Narrowest aisle and door width
+- Indoor, outdoor or mixed use, and the floor type
+- Power type, and whether charging is available
+- Attachments needed, such as a side shift, fork extensions or a clamp
+- Start date, rental length and hours per day
+- With or without an operator
+- Safety equipment and certificates your site requires
+
+### What to check when the forklift is delivered
+Inspect the truck with the driver before you sign the delivery note. Damage you do not record on day one can become your bill at collection.
+- Data plate is readable and matches the capacity you were quoted
+- Forks are straight, with no cracks and working locking pins
+- Mast, chains and hydraulic hoses show no damage or leaks
+- Tyres have no deep cuts or missing chunks
+- Service brake, parking brake, steering, horn, lights and reversing alarm all work
+- Seat belt, overhead guard and load backrest are in place
+- Cameras and sensors work, if you asked for them
+- Certificates match the serial number on the truck
+- Photos are taken of all four sides, and the hour meter reading is recorded
+
+### Common mistakes when renting a forklift
+Most problems come from details that nobody asked about until the truck was on site.
+- Ordering by tonnage alone and ignoring load depth and lift height
+- Forgetting the lowered mast height at dock doors and containers
+- Choosing diesel for an enclosed building
+- Hiring an electric truck without checking the charging supply
+- Adding fork extensions or a clamp without a revised capacity figure
+- Letting untrained staff drive because the job is short
+
+### Frequently asked questions
+
+### Do you need a licence to drive a forklift in Dubai?
+Yes, forklift operators in Dubai need the appropriate licence, and the RTA has a forklift licence category. Warehouses should also hold proof of accredited operator training and confirm any extra site or free zone rules.
+
+### Can I rent a forklift with an operator?
+Many rental companies in the UAE offer this. Ask for copies of the operator's licence and training certificates before the start date, and agree the working hours and overtime in writing.
+
+### Can a diesel forklift be used inside a warehouse?
+It is best avoided in enclosed areas because exhaust fumes build up. If there is no alternative, get approval from your HSE team and confirm that ventilation is adequate.
+
+### Is it better to rent or buy a forklift?
+Renting usually suits seasonal peaks, short projects and cover for a truck under repair. Buying can make sense for steady daily use over several years, if you can also manage maintenance, inspection and operator training.
+
+TRUXO Heavy Equipment Rental is based in Dubai and rents forklifts for container loading and unloading, warehouse racking and stacking, factory handling and construction sites, with 24/7 technical support and deployment across the UAE. Send your measurements and the checklist above through truxo.ae/contact to get a quote.
+    `,
+    date: "Dec 17, 2026",
+    author: "TRUXO Editorial Team",
+    category: "Rental Guides",
+    image: "/images/seqi1xl1.jpg",
+    featured: true
+  },
+  {
     id: 5,
     slug: "wheel-excavator-vs-crawler-excavator",
     title: "Wheel Excavator vs Crawler Excavator: Which to Hire?",
@@ -86,7 +195,7 @@ TRUXO Heavy Equipment Rental is based in Dubai and has both types in its fleet: 
     author: "TRUXO Editorial Team",
     category: "Equipment Guides",
     image: "/images/qk70fve6.jpg",
-    featured: true
+    featured: false
   },
   {
     id: 4,
