@@ -3,6 +3,8 @@ import { insightsData } from "@/data/insights";
 import { services } from "@/data";
 import { getSupabaseAdmin } from "@/lib/supabaseAdmin";
 import { absoluteUrl } from "@/lib/site";
+import { parseAssetData } from "@/lib/fleetAsset";
+import { fleetPath } from "@/lib/fleetSlug";
 
 // Rebuilt at most hourly; the admin fleet API also revalidates it the moment equipment changes.
 export const revalidate = 3600;
@@ -42,14 +44,17 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   let equipment: MetadataRoute.Sitemap = [];
   const supabase = getSupabaseAdmin();
   if (supabase) {
-    const { data, error } = await supabase.from("fleet").select("asset_id, created_at");
+    const { data, error } = await supabase.from("fleet").select("asset_id, type, model, created_at");
     if (error) console.error("sitemap: could not load fleet", error);
-    equipment = (data ?? []).map((row) => ({
-      url: absoluteUrl(`/fleet/${encodeURIComponent(row.asset_id)}`),
-      lastModified: validDate(row.created_at) ?? now,
-      changeFrequency: "weekly",
-      priority: 0.8,
-    }));
+    equipment = (data ?? []).map((row) => {
+      const { brand, name } = parseAssetData(row);
+      return {
+        url: absoluteUrl(fleetPath(row.asset_id, brand, name)),
+        lastModified: validDate(row.created_at) ?? now,
+        changeFrequency: "weekly" as const,
+        priority: 0.8,
+      };
+    });
   }
 
   return [...staticPages, ...equipment, ...articles];

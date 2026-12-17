@@ -1,9 +1,10 @@
 import React, { cache } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 import { getSupabaseAdmin } from "@/lib/supabaseAdmin";
 import { parseAssetData } from "@/lib/fleetAsset";
+import { fleetPath, fleetSlug, slugify } from "@/lib/fleetSlug";
 import JsonLd from "@/components/seo/JsonLd";
 import { BUSINESS_REF, breadcrumbJsonLd, pageMetadata } from "@/lib/seo";
 import { absoluteUrl, BUSINESS } from "@/lib/site";
@@ -20,30 +21,61 @@ import type { Metadata } from "next";
 // actually renders (never `*`, which would pull internal fields like client_id).
 const VEHICLE_COLUMNS = "asset_id, type, model, image, location, status";
 
+function decodeParam(param: string): string {
+  try {
+    return decodeURIComponent(param);
+  } catch {
+    return param;
+  }
+}
+
 // React cache(): generateMetadata and the page below both call this, but it only hits the database once per request.
-const loadVehicle = cache(async (id: string) => {
+// The URL is a readable slug (see src/lib/fleetSlug.ts). The fleet table is small, so the slug is matched against
+// every row rather than stored in its own column. An old /fleet/AST-XXXXXX link, or a slug from before a model was
+// renamed, comes back as "moved" so the page can redirect it to the current URL.
+const loadVehicle = cache(async (param: string) => {
   const supabase = getSupabaseAdmin();
   if (!supabase) return { status: "no-db" as const };
-  const { data: vehicle, error } = await supabase.from("fleet").select(VEHICLE_COLUMNS).eq("asset_id", id).single();
-  if (error || !vehicle) return { status: "not-found" as const };
-  return { status: "ok" as const, vehicle, ...parseAssetData(vehicle) };
+  const { data: rows, error } = await supabase.from("fleet").select(VEHICLE_COLUMNS);
+  if (error || !rows) return { status: "not-found" as const };
+
+  const wanted = decodeParam(param);
+  const lower = wanted.toLowerCase();
+  const withSlugs = rows.map((vehicle) => {
+    const parsed = parseAssetData(vehicle);
+    return { vehicle, parsed, slug: fleetSlug(vehicle.asset_id, parsed.brand, parsed.name) };
+  });
+
+  const current = withSlugs.find((row) => row.slug === lower);
+  if (current) return { status: "ok" as const, vehicle: current.vehicle, slug: current.slug, ...current.parsed };
+
+  const moved =
+    withSlugs.find((row) => row.vehicle.asset_id === wanted) ??
+    withSlugs.find((row) => {
+      const idSlug = slugify(row.vehicle.asset_id);
+      return idSlug !== "" && (lower === idSlug || lower.endsWith(`-${idSlug}`));
+    });
+  if (moved) return { status: "moved" as const, slug: moved.slug };
+
+  return { status: "not-found" as const };
 });
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { id } = await params;
   const result = await loadVehicle(id);
+  // A "moved" URL is redirected by the page below; it needs no metadata of its own.
   if (result.status !== "ok") {
     return { title: "Equipment Not Found", robots: { index: false, follow: true } };
   }
 
-  const { vehicle, brand, name, image } = result;
+  const { vehicle, brand, name, image, slug } = result;
   const fullName = `${brand} ${name}`.trim();
   const location = vehicle.location || BUSINESS.locality;
 
   return pageMetadata({
     title: `${fullName} for Rent in ${BUSINESS.locality}`,
     description: `Rent the ${fullName} from TRUXO in ${location}. Inspected, serviced heavy equipment for construction and industrial projects across the UAE. Request a quote.`,
-    path: `/fleet/${encodeURIComponent(id)}`,
+    path: `/fleet/${slug}`,
     keywords: [`${fullName} rental`, `${brand} rental Dubai`, "heavy equipment rental Dubai", "TRUXO fleet"],
     image: { url: image, alt: `${fullName} available for rent in ${location}` },
   });
@@ -56,17 +88,20 @@ export default async function FleetSpecPage({ params }: Props) {
   if (result.status === "no-db") {
     return <div>Database connection error</div>;
   }
+  if (result.status === "moved") {
+    permanentRedirect(`/fleet/${result.slug}`);
+  }
   if (result.status === "not-found") {
     notFound();
   }
 
-  const { vehicle, brand: parsedBrand, name: parsedName, image: imageSrc } = result;
+  const { vehicle, slug, brand: parsedBrand, name: parsedName, image: imageSrc } = result;
   const fullName = `${parsedBrand} ${parsedName}`.trim();
   const location = vehicle.location || BUSINESS.locality;
   const supabase = getSupabaseAdmin();
 
   // Fetch 3 other random vehicles for recommendations
-  const { data: recommendations } = supabase ? await supabase.from('fleet').select('asset_id, type, model, image').neq('asset_id', id).limit(3) : { data: null };
+  const { data: recommendations } = supabase ? await supabase.from('fleet').select('asset_id, type, model, image').neq('asset_id', vehicle.asset_id).limit(3) : { data: null };
 
   return (
     <main className="min-h-screen bg-[#050505] text-[#F5F2EB] font-sans pb-24 md:pb-0 selection:bg-[#C5A059] selection:text-[#12131A]">
@@ -79,7 +114,7 @@ export default async function FleetSpecPage({ params }: Props) {
           serviceType: "Heavy equipment rental",
           description: `${fullName} available to rent from TRUXO in ${location} for construction, industrial and infrastructure projects across the UAE.`,
           image: imageSrc.startsWith("http") ? imageSrc : absoluteUrl(imageSrc),
-          url: absoluteUrl(`/fleet/${encodeURIComponent(id)}`),
+          url: absoluteUrl(`/fleet/${slug}`),
           brand: { "@type": "Brand", name: parsedBrand },
           areaServed: { "@type": "Country", name: BUSINESS.countryName },
           provider: BUSINESS_REF,
@@ -88,7 +123,7 @@ export default async function FleetSpecPage({ params }: Props) {
       <JsonLd
         data={breadcrumbJsonLd([
           { name: "Our Fleet", path: "/fleet" },
-          { name: fullName, path: `/fleet/${encodeURIComponent(id)}` },
+          { name: fullName, path: `/fleet/${slug}` },
         ])}
       />
 
@@ -259,7 +294,7 @@ export default async function FleetSpecPage({ params }: Props) {
                 return (
                   <Link 
                     key={rec.asset_id}
-                    href={`/fleet/${rec.asset_id}`}
+                    href={fleetPath(rec.asset_id, recBrand, recName)}
                     className="group relative h-[300px] rounded-3xl overflow-hidden border border-white/5 bg-[#111113] block"
                   >
                     <Image 

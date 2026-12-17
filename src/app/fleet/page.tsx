@@ -1,5 +1,6 @@
 import JsonLd from "@/components/seo/JsonLd";
 import { parseAssetData } from "@/lib/fleetAsset";
+import { fleetPath } from "@/lib/fleetSlug";
 import { itemListJsonLd } from "@/lib/seo";
 import { getSupabaseAdmin } from "@/lib/supabaseAdmin";
 import FleetExplorer, { type FleetCardAsset } from "./FleetExplorer";
@@ -38,7 +39,7 @@ export default async function FleetPage() {
         <JsonLd
           data={itemListJsonLd(
             "TRUXO heavy equipment rental fleet",
-            assets.map((asset) => ({ name: `${asset.brand} ${asset.name}`.trim(), path: `/fleet/${encodeURIComponent(asset.id)}` })),
+            assets.map((asset) => ({ name: `${asset.brand} ${asset.name}`.trim(), path: fleetPath(asset.id, asset.brand, asset.name) })),
           )}
         />
       )}

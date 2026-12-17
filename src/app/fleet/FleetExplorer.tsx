@@ -5,6 +5,7 @@ import { motion, AnimatePresence, useScroll, useTransform } from "framer-motion"
 import { MapPin, Info } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
+import { fleetPath } from "@/lib/fleetSlug";
 
 // One card's worth of equipment data, prepared on the server (see page.tsx) so the list is in the HTML crawlers receive.
 export type FleetCardAsset = {
@@ -132,7 +133,7 @@ export default function FleetExplorer({ assets }: { assets: FleetCardAsset[] }) 
                     
                     {/* Card CTA */}
                     <div className="p-6 pt-0 mt-auto">
-                      <Link href={`/fleet/${item.id}`} aria-label={`View ${item.brand} ${item.name} specifications and request a quote`} className="block text-center w-full py-3.5 rounded-xl bg-white/5 border border-white/10 text-white font-bold text-xs uppercase tracking-widest hover:bg-[#C5A059] hover:text-[#12131A] hover:border-[#C5A059] transition-all duration-300">
+                      <Link href={fleetPath(item.id, item.brand, item.name)} aria-label={`View ${item.brand} ${item.name} specifications and request a quote`} className="block text-center w-full py-3.5 rounded-xl bg-white/5 border border-white/10 text-white font-bold text-xs uppercase tracking-widest hover:bg-[#C5A059] hover:text-[#12131A] hover:border-[#C5A059] transition-all duration-300">
                         view specifications
                       </Link>
                     </div>
