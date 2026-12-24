@@ -1,5 +1,97 @@
 export const insightsData = [
   {
+    id: 7,
+    slug: "rent-or-buy-heavy-equipment-uae",
+    title: "Rent or Buy Heavy Equipment? A UAE Contractor Guide",
+    excerpt: "Rent or buy heavy equipment? Use this break-even method, true cost-of-ownership list and checklist to see which saves UAE contractors more on each machine.",
+    content: `
+Whether to rent or buy heavy equipment comes down to one question: how many days will the machine actually work for you? If it will be busy almost every working day for several years, buying usually costs less per working day. If the work is short, seasonal, uncertain or spread across different machine types, renting usually wins, because you pay only for the days you need it.
+This guide shows UAE contractors how to work out the real cost of ownership, calculate a break-even point and avoid the mistakes that make buying look cheaper than it is.
+
+### Should you rent or buy heavy equipment?
+Rent when utilisation is low or uncertain, and buy when a machine will be fully used on a steady pipeline of work. Everything else, including cash flow, maintenance capacity and storage, shifts the line one way or the other.
+Most contractors in Dubai, Abu Dhabi and Sharjah end up with a mix. They own the machines that work every day on almost every job, and rent the rest for peaks, specialist tasks and projects in another emirate. Make the call machine by machine, not for the whole fleet.
+
+### What does it really cost to own a machine in the UAE?
+The purchase price is only the starting point. The true cost of ownership is everything you pay while you own the machine, minus what you get back when you sell it.
+- Purchase price, or the deposit plus interest if you finance it.
+- Depreciation: the drop between what you pay and what you can sell it for later.
+- Insurance, plus registration and inspection for machines that travel on public roads or need third-party certification.
+- Scheduled servicing, filters, oils, wear parts, tyres or undercarriage.
+- Unplanned repairs, and the cost of a stopped job while you wait for parts.
+- A yard or secure storage when the machine is between jobs.
+- Transport between sites, usually on a low-bed trailer for tracked machines.
+UAE conditions add to some of these. Long hours in summer heat put extra load on cooling systems, hydraulics, batteries and tyres, and fine dust shortens filter life. Budget for this instead of using service intervals written for cooler climates.
+With a typical dry hire, the rental rate covers most of the machine-side costs above, although fuel, the operator and daily checks usually stay with you. Read the agreement to see which items are included.
+
+### How to calculate your rent or buy break-even point
+Compare the cost per working day of owning against the rental rate for the same machine, using honest numbers for your own business.
+- Step 1: Estimate the total cost of owning the machine for the period you would keep it, using the list above. Subtract the resale value you realistically expect at the end.
+- Step 2: Estimate how many days the machine will actually work over that period. Count confirmed and likely projects only, and leave out idle days between jobs.
+- Step 3: Divide the net ownership cost by the working days. This is your owned cost per working day.
+- Step 4: Get rental quotes for the same class of machine on the terms you would really use, such as daily, weekly or monthly. Convert them to a cost per working day.
+- Step 5: Compare. If the owned cost per working day is clearly lower, and you are confident in the utilisation figure, buying makes sense. If the two are close, renting usually wins because it carries less risk.
+- Step 6: Test the result. Cut your working-day estimate by a quarter and run it again. If buying stops making sense, your decision depends on work you have not yet won.
+This is why utilisation matters more than purchase price: a cheap machine that works part of the year can cost more per working day than a rented one.
+
+### When does renting heavy equipment make more sense?
+Renting is the better choice when the need is short, uncertain or specialist. It also protects cash that the business needs for labour, materials and retention.
+- The machine is needed for one phase only, such as excavation or site clearance.
+- You have a temporary peak, or a project in another emirate where moving your own machine is not worth it.
+- The job needs a size or type of machine you rarely use, such as a larger excavator or a mobile crane.
+- You do not have a workshop, mechanics or a yard to support the machine.
+- Your own machine is down for repair and the project cannot stop.
+Renting also moves breakdown risk to the rental company. Check the agreement for how fast they respond and whether they replace a machine that cannot be repaired quickly.
+
+### When does buying construction equipment make more sense?
+Buying makes sense when a machine will work most days for several years and you can maintain it properly. It also suits companies that need the machine on standby without paying rent while it waits.
+- You have a steady pipeline of work that uses the same machine type on most jobs.
+- You have, or can afford, maintenance staff, spare parts and a yard.
+- You have the cash or financing without starving other parts of the business.
+- Your break-even calculation still favours buying after you reduce the utilisation estimate.
+
+### Rent, lease or buy: what is the difference?
+Renting is short to medium term and the machine goes back at the end. Leasing is a longer finance arrangement, often for years, where you pay for use of the machine and may have an option to buy it. Buying makes the machine your asset, with all the costs and resale value that come with it.
+Long-term rental sits between them. It gives you a machine for months at a time, usually at a better rate than short hire, without the ownership costs. For a project of known length, ask for a long-term rental quote before you consider buying.
+
+### Rent or buy checklist for UAE contractors
+Work through this list before you sign a purchase order or a rental agreement.
+- Do I know how many days this machine will really work in the next year?
+- Have I included depreciation, insurance, servicing, repairs, storage and transport in the ownership cost?
+- Have I allowed for extra wear from summer heat and dust?
+- Do I have the people and workshop to maintain this machine properly?
+- What happens to the project if my own machine breaks down?
+- Have I compared rental quotes for the same machine class and the same terms?
+- Does the rental quote include maintenance, breakdown cover and delivery, or are they extra?
+- Have I asked my accountant how buying, leasing or renting affects tax, VAT recovery and depreciation for my company?
+
+### Common mistakes when comparing rental and ownership costs
+Most bad decisions come from comparing the wrong numbers.
+- Comparing the monthly loan payment with the monthly rental rate, while ignoring servicing, insurance and repairs.
+- Assuming the machine will work every day, when in practice it waits between jobs and moves between sites.
+- Forgetting the cost of idle time: an owned machine still costs money when it is parked.
+- Overestimating resale value, especially for machines worked hard in heat and dust without full service records.
+- Not comparing like for like: different machine size, age or terms between quotes.
+
+### Frequently asked questions
+### Is it cheaper to rent or buy heavy equipment?
+It depends on utilisation. Buying is usually cheaper per working day when a machine is busy most days for several years; renting is cheaper when it would otherwise sit idle for long periods.
+### How do I know if I am using a machine enough to buy it?
+Divide the full net cost of owning it by the number of days it will actually work, then compare that with the rental cost per working day. If buying only wins on your best-case forecast, rent for now.
+### Can I rent heavy equipment on a monthly basis in Dubai?
+Yes, many rental companies in Dubai and across the UAE offer daily, weekly and monthly hire. Ask for each option in writing so you can compare the true cost for your project length.
+### Should a small contractor buy an excavator?
+Only if it will be working most of the time and you can maintain it. Many small contractors rent first, track how often they need the machine, and buy once the work is steady.
+
+TRUXO Heavy Equipment Rental is based in Dubai and offers excavators, forklifts, wheel loaders, cranes and trucks, with flexible rental agreements matched to project timelines, 24/7 technical support and deployment anywhere in the UAE. If your break-even calculation points to renting, or you want a rental quote to compare against a purchase, contact the team at truxo.ae/contact.
+    `,
+    date: "Dec 24, 2026",
+    author: "TRUXO Editorial Team",
+    category: "Rental Guides",
+    image: "/images/meobb3i1.jpg",
+    featured: true
+  },
+  {
     id: 6,
     slug: "forklift-rental-dubai-warehouse-checklist",
     title: "Forklift Rental Dubai: Warehouse Hire Checklist",
@@ -106,7 +198,7 @@ TRUXO Heavy Equipment Rental is based in Dubai and rents forklifts for container
     author: "TRUXO Editorial Team",
     category: "Rental Guides",
     image: "/images/seqi1xl1.jpg",
-    featured: true
+    featured: false
   },
   {
     id: 5,
