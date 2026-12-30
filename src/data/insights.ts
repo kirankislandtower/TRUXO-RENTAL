@@ -1,5 +1,99 @@
 export const insightsData = [
   {
+    id: 8,
+    slug: "equipment-rental-agreement-uae",
+    title: "Equipment Rental Agreement UAE: Questions to Ask",
+    excerpt: "Signing an equipment rental agreement in the UAE? Use these questions, red flags and a handover checklist to avoid surprise charges for damage and downtime.",
+    content: `
+Before you sign an equipment rental agreement in the UAE, make sure it answers five things in writing: exactly what you are paying for, when the hire starts and stops, who pays if the machine is damaged or breaks down, who operates and insures it, and how you hand it back. Most hire disputes start with one of these left vague.
+This guide lists the questions to ask, the clauses to read closely and a handover checklist you can use on site.
+
+### What should an equipment rental agreement in the UAE include?
+A good agreement identifies the machine, the rate and what it covers, the hire period, responsibilities for operation, maintenance, damage and insurance, and the return conditions. If any of these is missing, ask for it to be added before work starts.
+At a minimum, check that the document covers:
+- The machine: type, make and model, capacity or size class, and a serial, fleet or plate number so there is no doubt which unit you received.
+- The rate: hourly, daily, weekly or monthly, the working hours it allows, and what counts as overtime.
+- The hire period: start date, minimum hire period, and how and when you can end the hire.
+- Delivery and collection: who arranges transport, the cost each way, and whether a low-bed trailer or escort is needed.
+- Responsibilities: who supplies the operator, fuel, daily checks, servicing and repairs.
+- Damage, loss and insurance: who carries the risk and up to what amount.
+- Payment terms, deposit, VAT and what happens if an invoice is disputed.
+
+### What questions should you ask before signing a heavy equipment rental contract?
+Ask questions that turn assumptions into written terms. A cheaper-looking quote can cost more once transport, overtime and damage terms are added.
+- Is the rate for a single shift or for round-the-clock use, and how are extra hours charged?
+- Is there a minimum hire period, and is it charged in full if you finish early?
+- Are delivery and collection included, and are they charged at the same rate if the site moves?
+- Is the hire dry (machine only) or wet (with operator)? If wet, does the rate include the operator's overtime, accommodation and transport?
+- Who pays for fuel, and is the machine delivered with a full tank?
+- Who does scheduled servicing during a long hire?
+- What happens if the machine breaks down: how quickly will they respond, and do you pay rent while it is out of action?
+- Will they replace a machine that cannot be repaired quickly?
+- What insurance does the rental company hold, and what must you insure yourself?
+- What documents come with the machine, such as registration, inspection certificates and the operator's licence?
+- How do you give off-hire notice, and when does charging stop?
+
+### Who is liable for damage, breakdowns and insurance?
+Under most heavy equipment rental contracts, the hirer is responsible for damage caused by misuse, accidents or negligence while the machine is on their site, and the rental company is responsible for normal wear and mechanical faults. The details vary, so read this section word for word.
+Look for three things. First, what counts as normal wear and tear compared with damage you will be charged for, for example worn bucket teeth versus a cracked boom. Second, whether the rental company's insurance covers the machine on your site, and whether there is an excess you must pay. Third, whether you must hold your own third-party liability or contractor's all-risk cover that names the rented equipment.
+Also check the breakdown clause. A fair agreement stops or reduces rent while a machine is down through no fault of yours, and says how fast a technician or replacement will arrive. If it says nothing, assume you will keep paying while the job waits.
+
+### How do minimum hire periods, off-hire and extensions work?
+Most rental companies set a minimum charge, such as one day, one week or one month, and charge until the machine is formally off-hired. Charging usually stops when the rental company records your off-hire request, not when the machine stops working.
+Before you sign, confirm how off-hire notice must be given (email, phone or a form), what reference number you get back, and whether charges stop on the day of notice or on the day of collection. If collection is delayed by the rental company, ask that the agreement says you will not be charged for the waiting days.
+For extensions, ask whether the same rate applies and whether a longer total hire moves you to a better weekly or monthly rate. If your programme may slip, agree the extension rate now.
+
+### Wet hire vs dry hire: how does it change the agreement?
+On a dry hire you supply the operator, so you carry more responsibility for how the machine is used and for daily checks. On a wet hire the rental company supplies the operator, which usually moves some of the operating responsibility to them.
+For dry hire, the agreement will normally require your operator to be trained and to hold the licence or certification the authorities and your site require. Keep copies on file, because an accident with an unqualified operator can leave you exposed. For wet hire, check the operator's working hours, who pays overtime, and who directs the work on site. Either way, your site's own safety rules and the relevant local authority requirements govern how the machine is used.
+
+### Documents to request with the rental agreement
+Ask for the paperwork before delivery so the machine is not stopped at the site gate.
+- A copy of the signed agreement or purchase order with the agreed rate.
+- Registration documents for machines that travel on public roads.
+- A valid third-party inspection certificate for cranes, forklifts and other lifting equipment, where your site or client requires one.
+- Insurance details from the rental company.
+- Operator licence and training records for wet hire.
+
+### On-hire and off-hire handover checklist
+A short joint inspection at delivery and collection prevents most damage disputes. Do it with the driver or the rental company's representative, and both sign the record.
+- Step 1: Check the machine on the delivery note matches the agreement, including model and serial or plate number.
+- Step 2: Walk round and photograph all four sides, the attachments, tyres or tracks, the glass and the cab, with the date visible.
+- Step 3: Note existing damage, leaks and wear on the delivery note before signing.
+- Step 4: Record the hour meter reading and fuel level.
+- Step 5: Test the controls, lights, horn, reversing alarm and seat belt.
+- Step 6: Confirm manuals, keys and any attachments listed in the agreement are present.
+- Step 7: At off-hire, repeat the same photos, hour meter and fuel reading, and get the collection note signed.
+Keep the photos and signed notes on the project file as evidence if a damage charge arrives later.
+
+### Red flags in an equipment hire agreement
+Some terms are not unusual on their own but deserve a question before you sign.
+- No machine description, or wording that allows the rental company to send any similar unit.
+- Rent continues during breakdowns with no limit.
+- Unlimited liability for damage, with no cap or excess stated.
+- Charges continue until collection, with no deadline for the rental company to collect.
+- Fuel, cleaning or transport charged at rates not stated in the agreement.
+- Verbal promises, such as a free replacement machine, that are not written anywhere.
+
+### Frequently asked questions
+### Is a written agreement needed for a short equipment hire?
+Yes. Even a one-day hire should have a written quote or agreement that states the rate, the hours, who operates the machine and who pays for damage.
+### Does an equipment rental agreement in the UAE include VAT?
+It depends on how the rate is quoted. Ask whether the price includes or excludes VAT and check that the invoice shows it clearly so you can account for it correctly.
+### Can I end an equipment rental early?
+Usually yes, but the minimum hire period still applies. Check the notice period and whether a discounted long-term rate is recalculated if you finish early.
+### Who pays if a rented excavator breaks down on site?
+Normally the rental company pays for repairs caused by mechanical faults, and you pay for damage caused by misuse or accidents. Make sure the agreement also says whether rent stops while the machine is down.
+
+TRUXO Heavy Equipment Rental is based in Dubai and offers excavators, forklifts, wheel loaders, cranes and trucks, with flexible rental agreements matched to project timelines, 24/7 technical support and deployment anywhere in the UAE. If you would like to see how a rental agreement would work for your project, or need a quote to compare, contact the team at truxo.ae/contact.
+    `,
+    date: "Dec 31, 2026",
+    author: "TRUXO Editorial Team",
+    category: "Rental Guides",
+    image: "/images/vo7kn0uz.jpg",
+    featured: true
+  },
+  {
     id: 7,
     slug: "rent-or-buy-heavy-equipment-uae",
     title: "Rent or Buy Heavy Equipment? A UAE Contractor Guide",
@@ -89,7 +183,7 @@ TRUXO Heavy Equipment Rental is based in Dubai and offers excavators, forklifts,
     author: "TRUXO Editorial Team",
     category: "Rental Guides",
     image: "/images/meobb3i1.jpg",
-    featured: true
+    featured: false
   },
   {
     id: 6,
